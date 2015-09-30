@@ -36,6 +36,6 @@ Organizations have the option to:
 
 The first two options act like their equivalent non-organization functions, except filtered to the organization.
 
-The last option lets Kim search for people based on skills she enters.
+The last option lets Sam search for people based on skills she enters.
 
 She gets a list of users with skills that she can message.
